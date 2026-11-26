@@ -62,13 +62,6 @@ people:
 
   - group: "Master Student"
     items:
-      - name: "Erik Näsström"
-        role: ""
-        email: ""
-        photo: ""
-        interests: "Nanopore signal processing"
-        weight: 1
-
       - name: "Sulidan Daerwan"
         role: "Master thesis project"
         email: ""
