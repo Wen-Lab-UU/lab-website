@@ -1,4 +1,4 @@
-﻿---
+---
 title: "People"
 build:
   list: true
@@ -81,6 +81,15 @@ people:
         photo: ""
         interests: "Neuromorphic IC design"
         weight: 3
+
+      - name: "Yiwen Xu"
+        role: "Master thesis project"
+        affiliation: ""
+        email: ""
+        photo: ""
+        interests: "Neuromorphic circuit based on CMOS"
+        weight: 4
+
   - group: "Bachelor Student"
     items: []
 
